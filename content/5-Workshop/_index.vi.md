@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 
 
-# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint
+# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoin
 
 #### Tổng quan
 
