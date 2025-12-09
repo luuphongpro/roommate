@@ -7,17 +7,17 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Hoàng Mai Vy
+&emsp; **Họ và tên:** Huỳnh Văn Phú
 
-&emsp; **Số điện thoại:** 0862498257
+&emsp; **Số điện thoại:** 0369698361
 
-&emsp; **Email:** vynguyen08257@gmail.com
+&emsp; **Email:** phuhuynh.010104@gmail.com
 
 &emsp; **Trường:** Đại học Sài Gòn
 
 &emsp; **Ngành:** Công nghệ thông tin
 
-&emsp; **Lớp:** AWS092025
+&emsp; **Lớp:** DKP1221
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
 

@@ -9,17 +9,17 @@ chapter: false
 # Internship Report
 
 ### Student Information:
-&emsp; **Full Name:** Nguyễn Hoàng Mai Vy
+&emsp; **Full Name:** Huỳnh Văn Phú
 
-&emsp; **Phone Number:** 0862498257
+&emsp; **Phone Number:** 0369698361
 
-&emsp; **Email:** vynguyen08257@gmail.com
+&emsp; **Email:** phuhuynh.010104@gmail.com
 
 &emsp; **University:** Saigon University 
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS092025
+&emsp; **Class:** DKP1221
 
 &emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
